@@ -24,16 +24,16 @@
 		const rect = sectionEl.getBoundingClientRect();
 		const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
 
-		const startOffset = viewportHeight * 0.92;
-		const endOffset = viewportHeight * 0.42;
+		const startOffset = viewportHeight * 0.8;
+		const endOffset = viewportHeight * 0.2;
 		const rawProgress = (startOffset - rect.top) / (startOffset - endOffset);
 
-		motionProgress = clamp(rawProgress, 0, 1);
+		motionProgress = clamp(rawProgress, 0, 1.65);
 	}
 
 	$: eased = easeOutCubic(motionProgress);
 
-	$: rotateXDeg = isDesktop ? (1 - eased) * 12 : 0;
+	$: rotateXDeg = isDesktop ? (1 - eased) * 50 : 0;
 	$: translateYPx = isDesktop ? (1 - eased) * 36 : (1 - eased) * 18;
 	$: scaleValue = isDesktop ? 0.985 + eased * 0.015 : 0.99 + eased * 0.01;
 	$: opacityValue = isDesktop ? 0.9 + eased * 0.1 : 0.94 + eased * 0.06;

@@ -322,8 +322,8 @@
 					<div class="space-y-3">
 						<h3 class="text-xl font-bold">Recent Activity</h3>
 						<div class="relative rounded-xl border border-zinc-800 bg-zinc-900 p-4">
-							<div class="absolute top-6 bottom-6 left-4 w-px bg-zinc-800"></div>
-							<div class="space-y-4">
+							<div class="relative space-y-4">
+								<div class="absolute top-2 bottom-2 left-[7px] w-px bg-zinc-800"></div>
 								{#each activities as activity}
 									<div class="group relative pl-7">
 										<div class={`absolute left-0 top-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full ${activity.tone}`}>

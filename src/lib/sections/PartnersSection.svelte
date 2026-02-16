@@ -28,7 +28,7 @@
 			<div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-background-light to-transparent dark:from-background-dark"></div>
 			<Marquee class="opacity-80 [--duration:28s]" pauseOnHover={true} repeat={6}>
 				{#each partners as partner, index}
-					<div class="group/logo mx-3 flex items-center justify-center rounded-lg border border-border/60 bg-muted/70 p-3">
+					<div class="group/logo mx-3 flex items-center justify-center rounded-lg border border-border/60 bg-muted/20 p-3">
 						<img
 							src={encodeURI(`/images/partners/${partner}`)}
 							alt={`Partner ${index + 1}`}
