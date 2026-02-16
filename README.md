@@ -99,7 +99,8 @@ minggu/
 ## Quick Start
 
 ```powershell
-cd D:\Codingan\svelte\minggu
+git clone https://github.com/akwancakra/minggu.git
+cd minggu
 npm install
 npm run dev
 ```
@@ -170,4 +171,3 @@ Source referensi awal konversi:
 - GitHub: https://github.com/akwancakra
 - LinkedIn: https://www.linkedin.com/in/akwan-cakra-tajimalela/
 - Email: wanprojects20@gmail.com
-
