@@ -1,0 +1,12 @@
+export { default as MingguPromoBar } from './MingguPromoBar.svelte';
+export { default as MingguNavbar } from './MingguNavbar.svelte';
+export { default as MingguBackgroundDecor } from './MingguBackgroundDecor.svelte';
+export { default as HeroSection } from './HeroSection.svelte';
+export { default as LearningDashboardSection } from './LearningDashboardSection.svelte';
+export { default as PartnersSection } from './PartnersSection.svelte';
+export { default as FeaturesSection } from './FeaturesSection.svelte';
+export { default as AiTutoringSection } from './AiTutoringSection.svelte';
+export { default as IntegrationsSection } from './IntegrationsSection.svelte';
+export { default as TestimonialsSection } from './TestimonialsSection.svelte';
+export { default as FinalCtaSection } from './FinalCtaSection.svelte';
+export { default as MingguFooter } from './MingguFooter.svelte';
